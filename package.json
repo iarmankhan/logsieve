@@ -1,0 +1,9 @@
+{
+  "name": "logsieve",
+  "version": "0.1.0",
+  "description": "Select file references, diagnostics and recent lines from a CI log",
+  "bin": { "logsieve": "./cli/logsieve.mjs" },
+  "engines": { "node": ">=22" },
+  "files": ["cli/*.mjs", "NOTICE.md"],
+  "license": "MIT"
+}
